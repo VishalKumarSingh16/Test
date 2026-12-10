@@ -4,5 +4,6 @@ class Main
 	{
 		System.out.println("How are you my dear friend!!!");
 		System.out.println("Good Night!!!");
+		System.out.println("Bye!!!");
 	}
 }
