@@ -23,4 +23,11 @@ class Main1
 		System.out.println("m1() task completed");
 >>>>>>> Stashed changes
 	}
+	
+	//Task-322(git revert)
+	public void m3()
+	{
+		System.out.println("m3() started");
+		System.out.println("m3() ended");
+	}
 }
